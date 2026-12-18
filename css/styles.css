@@ -229,12 +229,22 @@ strong { color: var(--text); }
   position: sticky;
   top: 0;
   z-index: 900;
+  border-bottom: 1px solid var(--border);
+  transition: box-shadow var(--transition);
+}
+/* Zemin + bulanıklık ayrı katmanda: header'ın kendisinde backdrop-filter olursa
+   mobil menü (position: fixed) header yüksekliğinde kesilir */
+.header::before {
+  content: "";
+  position: absolute; inset: 0;
+  z-index: -1;
   background: rgba(11, 13, 16, .82);
   backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--border);
-  transition: box-shadow var(--transition), background var(--transition);
+  -webkit-backdrop-filter: blur(14px);
+  transition: background var(--transition);
 }
-.header.is-scrolled { box-shadow: var(--shadow-sm); background: rgba(9, 11, 14, .94); }
+.header.is-scrolled { box-shadow: var(--shadow-sm); }
+.header.is-scrolled::before { background: rgba(9, 11, 14, .94); }
 .header .container {
   display: flex;
   align-items: center;
@@ -279,6 +289,28 @@ strong { color: var(--text); }
 }
 
 .header__actions { display: flex; align-items: center; gap: 10px; }
+
+/* sahibinden.com mağaza bağlantısı — sarı kare, siyah "s" */
+.nav__sahibinden {
+  display: inline-flex; align-items: center; gap: 10px;
+  margin-left: 4px;
+  border-radius: var(--radius-sm);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.nav__sahibinden:hover { transform: translateY(-2px); box-shadow: 0 8px 20px -8px rgba(255, 232, 0, .45); }
+.nav__sahibinden-icon {
+  display: grid; place-items: center;
+  width: 48px; height: 48px;
+  background: #ffe800;
+  color: #000;
+  border-radius: var(--radius-sm);
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  font-size: 1.9rem;
+  line-height: 1;
+  padding-bottom: 4px;
+}
+.nav__sahibinden-text { display: none; }
 .icon-btn {
   width: 44px; height: 44px;
   display: grid; place-items: center;
@@ -1003,18 +1035,6 @@ img.img--cutout,
 }
 .value-card h3 { font-size: 1.25rem; margin-bottom: 10px; }
 
-.team-grid { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
-.team-card { text-align: center; }
-.team-card__photo {
-  aspect-ratio: 1/1;
-  border-radius: var(--radius);
-  overflow: hidden;
-  border: 1px solid var(--border);
-  margin-bottom: 16px;
-}
-.team-card__photo img { width: 100%; height: 100%; object-fit: cover; }
-.team-card h4 { font-family: var(--font-body); text-transform: none; font-size: 1.1rem; }
-.team-card span { color: var(--primary); font-size: .88rem; }
 
 /* --------------------------------------------------------------------------
    21) İLETİŞİM
@@ -1076,6 +1096,40 @@ img.img--cutout,
   background: var(--surface);
 }
 .map-embed iframe { width: 100%; height: 100%; border: 0; filter: grayscale(.3) invert(.9) hue-rotate(180deg); }
+.map-embed__map { width: 100%; height: 100%; background: var(--bg); }
+.map-embed__map .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) grayscale(.35) brightness(.85) contrast(.95); }
+.map-embed template { display: none; }
+
+/* Harita işareti: koyu zemin üzerinde turuncu MRM logosu */
+.map-pin { background: none; border: 0; }
+.map-pin__box {
+  width: 58px; height: 58px;
+  border-radius: 14px;
+  border: 2px solid var(--primary);
+  box-shadow: 0 8px 22px rgba(0,0,0,.55), 0 0 0 6px rgba(255,106,26,.18);
+  overflow: hidden;
+  transition: transform .2s ease;
+}
+.map-pin__box svg { display: block; width: 100%; height: 100%; }
+.map-pin__tail {
+  width: 0; height: 0; margin: -1px auto 0;
+  border-left: 9px solid transparent; border-right: 9px solid transparent;
+  border-top: 11px solid var(--primary);
+}
+.map-pin:hover .map-pin__box { transform: translateY(-3px); }
+
+/* Leaflet açılır kutusu — site temasına uyumlu */
+.map-embed .leaflet-popup-content-wrapper,
+.map-embed .leaflet-popup-tip { background: var(--surface); color: var(--text); box-shadow: var(--shadow); }
+.map-embed .leaflet-popup-content-wrapper { border: 1px solid var(--border); border-radius: 12px; }
+.map-embed .leaflet-popup-content { margin: 14px 18px; font-family: var(--font-body); font-size: .9rem; line-height: 1.5; }
+.map-embed .leaflet-popup-content b { display: block; font-size: 1rem; margin-bottom: 4px; }
+.map-embed .leaflet-popup-content a { color: var(--primary); font-weight: 600; }
+.map-embed .leaflet-container a.leaflet-popup-close-button { color: var(--text-dim); }
+.map-embed .leaflet-control-attribution { background: rgba(11,13,16,.75); color: var(--text-dim); }
+.map-embed .leaflet-control-attribution a { color: var(--text-muted); }
+.map-embed .leaflet-bar a { background: var(--surface); color: var(--text); border-bottom-color: var(--border); }
+.map-embed .leaflet-bar a:hover { background: var(--surface-2, var(--surface)); color: var(--primary); }
 .map-placeholder { width: 100%; height: 100%; display: grid; place-items: center; color: var(--text-dim); text-align: center; gap: 10px; }
 .map-placeholder svg { width: 40px; height: 40px; color: var(--border-2); }
 
@@ -1173,6 +1227,14 @@ img.img--cutout,
   .nav__link:hover, .nav__link.is-active { background: var(--surface); }
   .nav__link.is-active::after, .nav__link:hover::after { display: none; }
   .nav .btn { display: inline-flex; margin-top: 14px; }
+  .nav__sahibinden {
+    margin: 10px 0 0; padding: 6px 16px 6px 6px;
+    background: var(--surface); color: var(--text);
+    border: 1px solid var(--border);
+    font-weight: 600;
+  }
+  .nav__sahibinden-icon { width: 40px; height: 40px; font-size: 1.6rem; }
+  .nav__sahibinden-text { display: inline; white-space: nowrap; }
 }
 
 @media (max-width: 640px) {

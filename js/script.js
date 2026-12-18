@@ -293,4 +293,43 @@ document.addEventListener("DOMContentLoaded", function () {
   document.querySelectorAll("[data-year]").forEach(function (el) {
     el.textContent = new Date().getFullYear();
   });
+
+  /* ----------------------------------------------------------------------
+     12) İletişim haritası (Leaflet) — konum #map üzerindeki data-lat/lng
+     ---------------------------------------------------------------------- */
+  const mapEl = document.getElementById("map");
+  if (mapEl && window.L) {
+    const lat = parseFloat(mapEl.dataset.lat);
+    const lng = parseFloat(mapEl.dataset.lng);
+    const zoom = parseInt(mapEl.dataset.zoom, 10) || 16;
+
+    const map = L.map(mapEl, { scrollWheelZoom: false }).setView([lat, lng], zoom);
+    // Sayfa kaydırılırken harita takılmasın; tıklayınca tekerlek yakınlaştırma açılır
+    map.on("click", function () { map.scrollWheelZoom.enable(); });
+    map.on("mouseout", function () { map.scrollWheelZoom.disable(); });
+
+    // OpenStreetMap karoları (anahtar gerekmez); koyu görünüm CSS filtresiyle verilir
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    }).addTo(map);
+
+    const pinTpl = document.getElementById("map-pin");
+    const icon = L.divIcon({
+      className: "map-pin",
+      html: '<div class="map-pin__box">' + (pinTpl ? pinTpl.innerHTML : "") + '</div><div class="map-pin__tail"></div>',
+      iconSize: [58, 68],
+      iconAnchor: [29, 68],
+      popupAnchor: [0, -66]
+    });
+
+    const directions = "https://www.google.com/maps/dir/?api=1&destination=" + lat + "," + lng;
+    L.marker([lat, lng], { icon: icon, title: "Miramoğlu Motorlu Araçlar", alt: "Miramoğlu Motorlu Araçlar" })
+      .addTo(map)
+      .bindPopup(
+        "<b>Miramoğlu Motorlu Araçlar</b>" +
+        "Koşukavak Mahallesi, 4244/4 Sokak, A Blok, No:2/1610 Bornova / İzmir<br>" +
+        '<a href="' + directions + '" target="_blank" rel="noopener">Yol tarifi al ↗</a>'
+      );
+  }
 });

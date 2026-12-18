@@ -9,6 +9,7 @@
         <link rel="preconnect" href="https://fonts.googleapis.com"/>
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
         <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
         <link rel="stylesheet" href="css/styles.css"/>
     </head>
     <body>
@@ -41,7 +42,7 @@
                     <a class="nav__link is-active" href="iletisim.html">İletişim</a>
                     <a class="btn btn--wa js-wa" href="#" data-wa-text="Merhaba, sipariş vermek istiyorum."><svg viewBox="0 0 24 24" fill="currentColor">
                             <path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2z"/>
-                        </svg>Sipariş / Bilgi</a>
+                        </svg>Sipariş / Bilgi</a><a class="nav__sahibinden" href="https://miramoglumotorluaraclar.sahibinden.com" target="_blank" rel="noopener" title="sahibinden.com mağazamız" aria-label="sahibinden.com mağazamız (yeni sekmede açılır)"><span class="nav__sahibinden-icon" aria-hidden="true">s</span><span class="nav__sahibinden-text">sahibinden.com Mağazamız</span></a>
                 </nav>
                 <div class="header__actions">
                     <a class="icon-btn" href="urunler.html" aria-label="Ürünlerde ara"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -189,10 +190,9 @@
                     <h2>Mağaza Konumumuz</h2>
                 </div>
                 <div class="map-embed">
-                    <!-- NOT: Aşağıdaki placeholder yerine Google Haritalar'dan aldığınız
-             "embed" iframe kodunu yapıştırabilirsiniz. Örnek:
-             <iframe src="https://www.google.com/maps/embed?pb=..." loading="lazy"></iframe> -->
-                    <iframe src="https://maps.google.com/maps?q=Ko%C5%9Fukavak%20Mahallesi%204244/4%20Sokak%20Bornova%20%C4%B0zmir&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Miramoğlu Motorlu Araçlar konum"></iframe>
+                    <!-- Harita konumu: data-lat / data-lng değerlerini değiştirin -->
+                    <div id="map" class="map-embed__map" data-lat="38.40196" data-lng="27.14439" data-zoom="16" role="region" aria-label="Miramoğlu Motorlu Araçlar konum haritası"></div>
+                    <template id="map-pin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" aria-hidden="true"><rect width="128" height="128" rx="28" fill="#0b0d10"/><g fill="#ff6a1a" transform="translate(14 47.39) scale(0.11630)"><path d="M564.37,122.61l15.4,22.47c-7.18,10.77-20.03,16.71-27.7,19.44-5.46,1.95-13.1,4.08-15.25,4.26h-52.31l13.27,18.05,63.53,86.42-30.89.58-93.29-127.61h89.95c6.99,0,18.94-5.67,21.53-7.19,7.66-4.51,12.6-10.22,15.77-16.42M558.34,93.75c.3,14.69-1.95,27.53-15.49,35.51-3.15,1.86-12.44,5.62-15.77,5.62h-112.28l109.95,150.4,58.67-1.09-76.5-104.06h30.02c3.9,0,14.79-3.44,18.93-4.92,15.28-5.45,30.57-15.49,37.13-30.86l-34.68-50.59h0Z"/><path d="M804.29.8l-111.87,156.27-90.91-127.06c-14.59-19.08-37.66-27.89-61.23-29.25l-20.86.09h0s-199.88-.86-199.88-.86c-11.42.66-22.72,3.07-32.99,7.55v63.8l.29-.4v64.24s-.36-.31-.36-.31v150.53h49.35v-99.27l.36.34v-30.94l87.52,130.15h57.17l-109.81-150.53h-34.88V46.86h11.24,0s1.27,0,1.27,0h.83s184.04-.47,184.04-.47c13.24.22,20.75,1.75,29.71,11.98l129.14,177.69L859.82.8h-55.52Z"/><path d="M810.48,141.07c-.14,21.82.01,43.79.03,65.66h.03v78.68h48.86l.4-213.05-49.33,68.7Z"/><path d="M0,.03h55.52l111.87,156.27,79.15-110.62v80.69l-79.16,108.92L49.38,69.43c-.06,65.52-.2,153.82.15,177.78,0,.08.01.15.02.23v37.2H.41"/></g></svg></template>
                 </div>
             </div>
         </section>
@@ -289,6 +289,7 @@
                 <path d="M18 15l-6-6-6 6"/>
             </svg>
         </button>
+        <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
         <script src="js/script.js"></script>
     </body>
 </html>
