@@ -374,8 +374,9 @@ strong { color: var(--text); }
   margin-bottom: 20px;
 }
 .hero__badge .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px rgba(255, 194, 26, .2); }
-.hero h1 { margin-bottom: 18px; }
-.hero h1 em { color: var(--primary); font-style: normal; }
+.hero h1, .hero .hero__title { margin-bottom: 18px; }
+.hero .hero__title { font-size: clamp(2.6rem, 6vw, 4.4rem); }  /* slayt 2-3: H1 gibi görünür, sayfada tek H1 kalır */
+.hero h1 em, .hero .hero__title em { color: var(--primary); font-style: normal; }
 .hero__lead { font-size: 1.15rem; max-width: 540px; margin-bottom: 30px; }
 .hero__cta { display: flex; flex-wrap: wrap; gap: 14px; }
 .hero__dots {
@@ -1034,6 +1035,48 @@ img.img--cutout,
   margin-bottom: 12px;
 }
 .value-card h3 { font-size: 1.25rem; margin-bottom: 10px; }
+
+/* Ana sayfa — teslimat bölgeleri: araç etiketleri */
+.seo-bolgeler .value-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.vehicle-tags {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+  gap: 10px; margin-top: 36px;
+}
+.vehicle-tags__label { color: var(--text-muted); font-size: .95rem; margin-right: 4px; }
+.vehicle-tags a, .vehicle-tags > span:not(.vehicle-tags__label) {
+  padding: 8px 16px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: .92rem; font-weight: 500;
+}
+.vehicle-tags a:hover { border-color: var(--primary); color: var(--primary); }
+
+/* Ana sayfa — Sık Sorulan Sorular */
+.faq { max-width: 860px; margin: 0 auto; display: grid; gap: 12px; }
+.faq__item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0 22px;
+  transition: border-color .2s ease;
+}
+.faq__item[open] { border-color: var(--border-2); }
+.faq__item summary {
+  list-style: none; cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  padding: 18px 0;
+  font-weight: 600; font-size: 1.05rem; color: var(--text);
+}
+.faq__item summary::-webkit-details-marker { display: none; }
+.faq__item summary::after {
+  content: "+"; flex: none;
+  font-family: var(--font-display); font-size: 1.6rem; line-height: 1;
+  color: var(--primary); transition: transform .2s ease;
+}
+.faq__item[open] summary::after { transform: rotate(45deg); }
+.faq__item p { padding: 0 0 18px; margin: 0; }
 
 
 /* --------------------------------------------------------------------------
