@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="tr">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>İletişim — Miramoğlu Motorlu Araçlar</title>
+        <meta name="description" content="Miramoğlu Motorlu Araçlar ile iletişime geçin. Telefon, e-posta, adres ve WhatsApp üzerinden hızlı destek."/>
+        <link rel="icon" type="image/svg+xml" href="images/favicon.svg"/>
+        <link rel="preconnect" href="https://fonts.googleapis.com"/>
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+        <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+        <link rel="stylesheet" href="css/styles.css"/>
+    </head>
+    <body>
+        <!-- ================= ÜST BİLGİ ŞERİDİ ================= -->
+        <div class="topbar">
+            <div class="container">
+                <ul class="topbar__list">
+                    <li class="topbar__item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <span>0 (538) 915 85 38</span>
+                    </li>
+                </ul>
+                <div class="topbar__socials">
+                    <a class="js-wa" href="#" data-wa-text="Merhaba, bilgi almak istiyorum." aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2z"/>
+                        </svg></a>
+                </div>
+            </div>
+        </div>
+        <!-- ================= HEADER ================= -->
+        <header class="header">
+            <div class="container">
+                <a href="index.html" class="brand"> <img class="brand__logo" src="images/logo.svg" alt="Miramoğlu Motorlu Araçlar"/> <span class="brand__text"><span class="brand__name">MİRAMOĞLU</span><span class="brand__tag">MOTORLU ARAÇLAR</span></span> </a>
+                <nav class="nav" aria-label="Ana menü">
+                    <a class="nav__link" href="index.html">Ana Sayfa</a>
+                    <a class="nav__link" href="urunler.html">Ürünler</a>
+                    <a class="nav__link" href="hakkimizda.html">Hakkımızda</a>
+                    <a class="nav__link is-active" href="iletisim.html">İletişim</a>
+                    <a class="btn btn--wa js-wa" href="#" data-wa-text="Merhaba, sipariş vermek istiyorum."><svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2z"/>
+                        </svg>Sipariş / Bilgi</a>
+                </nav>
+                <div class="header__actions">
+                    <a class="icon-btn" href="urunler.html" aria-label="Ürünlerde ara"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path d="m21 21-4.3-4.3"/>
+                        </svg></a>
+                    <button class="nav-toggle" aria-label="Menüyü aç">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 12h18M3 6h18M3 18h18"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </header>
+        <div class="nav-backdrop"></div>
+        <!-- ================= SAYFA BAŞLIĞI ================= -->
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Sayfa yolu">
+                    <a href="index.html">Ana Sayfa</a>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 6l6 6-6 6"/>
+                    </svg>
+                    <span>İletişim</span>
+                </nav>
+                <h1>İletişim</h1>
+                <p>Sorunuz mu var? Aradığınız bir parça mı var? Bize ulaşın, en hızlı şekilde dönüş yapalım.</p>
+            </div>
+        </section>
+        <!-- ================= İLETİŞİM ================= -->
+        <section class="section">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- SOL: BİLGİ KARTLARI -->
+                    <div>
+                        <div class="contact-cards">
+                            <div class="contact-card reveal">
+                                <div class="contact-card__icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                        <circle cx="12" cy="10" r="3"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>Adres</h4>
+                                    <p>Koşukavak Mahallesi, 4244/4 Sokak,<br/>A Blok, No:2/1610 Bornova / İzmir</p>
+                                </div>
+                            </div>
+                            <div class="contact-card reveal" data-delay="1">
+                                <div class="contact-card__icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>Telefon</h4>
+                                    <p><a href="tel:+905389158538">0 (538) 915 85 38</a></p>
+                                </div>
+                            </div>
+                            <div class="contact-card reveal" data-delay="2">
+                                <div class="contact-card__icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                        <path d="m22 7-10 5L2 7"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>E-posta</h4>
+                                    <p><a href="mailto:info@miramoglumotors.com">miramoglumotorluaraclar@gmail.com</a></p>
+                                </div>
+                            </div>
+                            <div class="contact-card reveal" data-delay="3">
+                                <div class="contact-card__icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <path d="M12 6v6l4 2"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4><br></h4>
+                                    <h4>7/24</h4>
+                                </div>
+                            </div>
+                        </div>
+                        <a class="btn btn--wa btn--block js-wa" style="margin-top:16px;" href="#" data-wa-text="Merhaba, iletişim sayfasından yazıyorum. Bilgi almak istiyorum."> <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2z"/>
+                            </svg>
+            WhatsApp'tan Anında Yaz </a>
+                    </div>
+                    <!-- SAĞ: FORM -->
+                    <div>
+                        <form class="form" data-contact-form novalidate>
+                            <h3 style="margin-bottom:8px;">Bize Mesaj Gönderin</h3>
+                            <p style="font-size:.92rem; margin-bottom:22px;">Formu doldurun, size en kısa sürede dönelim. Gönder'e bastığınızda mesajınız WhatsApp üzerinden bize iletilir.</p>
+                            <div class="form__row">
+                                <div class="field">
+                                    <label>Ad Soyad <span class="req">*</span>
+                                    </label>
+                                    <input type="text" name="ad" placeholder="Adınız Soyadınız" required/>
+                                </div>
+                                <div class="field">
+                                    <label>Telefon <span class="req">*</span>
+                                    </label>
+                                    <input type="tel" name="telefon" placeholder="05xx xxx xx xx" required/>
+                                </div>
+                            </div>
+                            <div class="form__row">
+                                <div class="field">
+                                    <label>E-posta</label>
+                                    <input type="email" name="eposta" placeholder="ornek@eposta.com"/>
+                                </div>
+                                <div class="field">
+                                    <label>Konu</label>
+                                    <input type="text" name="konu" placeholder="Örn. parça sorgusu"/>
+                                </div>
+                            </div>
+                            <div class="field">
+                                <label>Mesajınız <span class="req">*</span>
+                                </label>
+                                <textarea name="mesaj" placeholder="Aracınızın marka / model / yılı ve aradığınız parçayı yazabilirsiniz…" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--block">
+                                Mesajı Gönder
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/>
+                                </svg>
+                            </button>
+                            <div class="pd__note hidden" data-form-success style="margin-top:16px;">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20 6L9 17l-5-5"/>
+                                </svg>
+                                Teşekkürler! WhatsApp uygulaması açılıyor; mesajınızı göndererek talebinizi tamamlayabilirsiniz.
+                            </div>
+                            <p class="form__note">Bilgileriniz yalnızca size dönüş yapmak için kullanılır.</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ================= HARİTA ================= -->
+        <section class="section--tight">
+            <div class="container">
+                <div class="section-head center">
+                    <span class="eyebrow">Bizi Ziyaret Edin</span>
+                    <h2>Mağaza Konumumuz</h2>
+                </div>
+                <div class="map-embed">
+                    <!-- NOT: Aşağıdaki placeholder yerine Google Haritalar'dan aldığınız
+             "embed" iframe kodunu yapıştırabilirsiniz. Örnek:
+             <iframe src="https://www.google.com/maps/embed?pb=..." loading="lazy"></iframe> -->
+                    <iframe src="https://maps.google.com/maps?q=Ko%C5%9Fukavak%20Mahallesi%204244/4%20Sokak%20Bornova%20%C4%B0zmir&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Miramoğlu Motorlu Araçlar konum"></iframe>
+                </div>
+            </div>
+        </section>
+        <!-- ================= FOOTER ================= -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer__grid">
+                    <div class="footer__about">
+                        <a href="index.html" class="brand"><img class="brand__logo" src="images/logo.svg" alt="Miramoğlu Motorlu Araçlar"/><span class="brand__text"><span class="brand__name">MİRAMOĞLU</span><span class="brand__tag">MOTORLU ARAÇLAR</span></span></a>
+                        <p>Motorlu araçlarınız için orijinal Otokar yedek parçasında güvenilir adresiniz. Doğru parça, uygun fiyat ve hızlı teslimat.</p>
+                        <div class="footer__socials">
+                            <a class="js-wa" href="#" data-wa-text="Merhaba, bilgi almak istiyorum." aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2z"/>
+                                </svg></a>
+                        </div>
+                    </div>
+                    <div>
+                        <h4>Kurumsal</h4>
+                        <ul class="footer__links">
+                            <li>
+                                <a href="index.html">Ana Sayfa</a>
+                            </li>
+                            <li>
+                                <a href="hakkimizda.html">Hakkımızda</a>
+                            </li>
+                            <li>
+                                <a href="urunler.html">Ürünler</a>
+                            </li>
+                            <li>
+                                <a href="iletisim.html">İletişim</a>
+                            </li>
+                            <li>
+                                <a href="https://miramoglumotorluaraclar.sahibinden.com" target="_blank" rel="noopener">Sahibinden Mağazamız ↗</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>Kategoriler</h4>
+                        <ul class="footer__links">
+                            <li>
+                                <a href="urunler.html?model=sultan">Otokar Sultan</a>
+                            </li>
+                            <li>
+                                <a href="urunler.html?model=atlas">Otokar Atlas</a>
+                            </li>
+                            <li>
+                                <a href="urunler.html?model=bmc">BMC / Cummins</a>
+                            </li>
+                            <li>
+                                <a href="urunler.html?tip=motor">Komple Motorlar</a>
+                            </li>
+                            <li>
+                                <a href="urunler.html?tip=elektronik">Elektronik</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>İletişim</h4>
+                        <ul class="footer__contact">
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                                <span>Koşukavak Mahallesi, 4244/4 Sokak, A Blok, No:2/1610 Bornova/İzmir</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                                <span>0 (538) 915 85 38</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                    <path d="m22 7-10 5L2 7"/>
+                                </svg>
+                                <span>miramoglumotorluaraclar@gmail.com</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer__bar">
+                    <span>© <span data-year>2026</span> Miramoğlu Motorlu Araçlar. Tüm hakları saklıdır.</span>
+                    <span>Otokar Yedek Parça · Sultan · Atlas · BMC</span>
+                </div>
+            </div>
+        </footer>
+        <a class="wa-float js-wa" href="#" data-wa-text="Merhaba, iletişim sayfasından yazıyorum. Bilgi almak istiyorum." aria-label="WhatsApp ile iletişim"> <span class="wa-float__label">Sipariş & Bilgi için Yaz</span> <span class="wa-float__btn"><svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm5.8 14.06c-.24.68-1.42 1.3-1.95 1.35-.5.05-.5.42-3.16-.66-2.66-1.08-4.32-3.8-4.45-3.98-.13-.18-1.06-1.41-1.06-2.69s.67-1.91.91-2.17c.24-.26.53-.33.7-.33.18 0 .35 0 .5.01.16.01.38-.06.59.45.24.58.81 2 .88 2.15.07.14.12.31.02.5-.09.18-.14.29-.28.45-.14.16-.29.36-.42.48-.14.13-.28.28-.12.55.16.27.72 1.18 1.54 1.91 1.06.95 1.95 1.24 2.22 1.38.27.14.43.12.59-.07.16-.19.68-.79.86-1.06.18-.27.36-.22.6-.13.24.09 1.53.72 1.79.85.26.13.43.2.5.31.06.12.06.65-.18 1.32z"/>
+                </svg></span> </a>
+        <button class="to-top" aria-label="Yukarı çık">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 15l-6-6-6 6"/>
+            </svg>
+        </button>
+        <script src="js/script.js"></script>
+    </body>
+</html>
