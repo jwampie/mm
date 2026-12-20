@@ -1,0 +1,3443 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.033947,
+          41.045577
+        ]
+      },
+      "properties": {
+        "id": 1,
+        "prefix": 100,
+        "name": "bogazici",
+        "otoyol": "kopru",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.06167,
+          41.091128
+        ]
+      },
+      "properties": {
+        "id": 2,
+        "prefix": 100,
+        "name": "fsm",
+        "otoyol": "kopru",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.128919,
+          40.996779
+        ]
+      },
+      "properties": {
+        "id": 501,
+        "prefix": 500,
+        "name": "ANADOLU (ÇAMLICA)",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.2080316,
+          40.9824911
+        ]
+      },
+      "properties": {
+        "id": 502,
+        "prefix": 500,
+        "name": "SAMANDIRA",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "SAMANDIRA Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.2656549,
+          40.9705684
+        ]
+      },
+      "properties": {
+        "id": 503,
+        "prefix": 500,
+        "name": "SULTANBEYLİ",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "SULTANBEYLİ Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.312232,
+          40.949065
+        ]
+      },
+      "properties": {
+        "id": 504,
+        "prefix": 500,
+        "name": "MECİDİYE",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.331189,
+          40.934598
+        ]
+      },
+      "properties": {
+        "id": 505,
+        "prefix": 500,
+        "name": "KURTKÖY",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "KURTKÖY Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.345695,
+          40.929005
+        ]
+      },
+      "properties": {
+        "id": 506,
+        "prefix": 500,
+        "name": "ORHANLI",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "ORHANLI Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.394157,
+          40.869627
+        ]
+      },
+      "properties": {
+        "id": 507,
+        "prefix": 500,
+        "name": "Ş.PINAR",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.408394,
+          40.855196
+        ]
+      },
+      "properties": {
+        "id": 508,
+        "prefix": 500,
+        "name": "GEBZE ORG. SAN. BÖLGELERİ",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.474773,
+          40.805301
+        ]
+      },
+      "properties": {
+        "id": 509,
+        "prefix": 500,
+        "name": "GEBZE",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "GEBZE Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.504042,
+          40.800364
+        ]
+      },
+      "properties": {
+        "id": 510,
+        "prefix": 500,
+        "name": "MUALLİMKÖY",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "MUALLİMKÖY Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.6024944,
+          40.7795357
+        ]
+      },
+      "properties": {
+        "id": 511,
+        "prefix": 500,
+        "name": "LİMAN",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "LİMAN Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.529061,
+          40.781031
+        ]
+      },
+      "properties": {
+        "id": 512,
+        "prefix": 500,
+        "name": "DİL İSKELESİ",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.596208,
+          40.778328
+        ]
+      },
+      "properties": {
+        "id": 513,
+        "prefix": 500,
+        "name": "BATI HEREKE",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.769323,
+          40.770907
+        ]
+      },
+      "properties": {
+        "id": 514,
+        "prefix": 500,
+        "name": "KÖRFEZ",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "KÖRFEZ Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.854188,
+          40.765869
+        ]
+      },
+      "properties": {
+        "id": 515,
+        "prefix": 500,
+        "name": "BATI İZMİT",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "BATI İZMİT Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.976003,
+          40.780576
+        ]
+      },
+      "properties": {
+        "id": 516,
+        "prefix": 500,
+        "name": "KANDIRA",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "KANDIRA Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.032415,
+          40.766048
+        ]
+      },
+      "properties": {
+        "id": 517,
+        "prefix": 500,
+        "name": "KARTEPE",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "KARTEPE Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.03926,
+          40.747242
+        ]
+      },
+      "properties": {
+        "id": 518,
+        "prefix": 500,
+        "name": "DOĞU İZMİT",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "DOĞU İZMİT Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.240254,
+          40.686465
+        ]
+      },
+      "properties": {
+        "id": 519,
+        "prefix": 500,
+        "name": "SAPANCA",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "SAPANCA Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.384707,
+          40.713146
+        ]
+      },
+      "properties": {
+        "id": 520,
+        "prefix": 500,
+        "name": "ADAPAZARI",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "ADAPAZARI Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.45496,
+          40.721748
+        ]
+      },
+      "properties": {
+        "id": 521,
+        "prefix": 500,
+        "name": "BEKİRPAŞA",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.567956,
+          40.719503
+        ]
+      },
+      "properties": {
+        "id": 522,
+        "prefix": 500,
+        "name": "AKYAZI",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "AKYAZI Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.717838,
+          40.757385
+        ]
+      },
+      "properties": {
+        "id": 524,
+        "prefix": 500,
+        "name": "HENDEK",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "HENDEK Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.0432,
+          40.834888
+        ]
+      },
+      "properties": {
+        "id": 525,
+        "prefix": 500,
+        "name": "DÜZCE (GÖLYAKA)",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.161218,
+          40.804785
+        ]
+      },
+      "properties": {
+        "id": 526,
+        "prefix": 500,
+        "name": "DÜZCE ORGANİZE SAN.",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.277475,
+          40.784249
+        ]
+      },
+      "properties": {
+        "id": 527,
+        "prefix": 500,
+        "name": "KAYNAŞLI",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "KAYNAŞLI Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.478534,
+          40.720024
+        ]
+      },
+      "properties": {
+        "id": 528,
+        "prefix": 500,
+        "name": "ABANT",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.563292,
+          40.742643
+        ]
+      },
+      "properties": {
+        "id": 529,
+        "prefix": 500,
+        "name": "BOLU BATI",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "Bolu",
+        "query": "BOLU BATI Bolu Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.764307,
+          40.758281
+        ]
+      },
+      "properties": {
+        "id": 530,
+        "prefix": 500,
+        "name": "ÇAYDURT",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "ÇAYDURT Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.009311,
+          40.766374
+        ]
+      },
+      "properties": {
+        "id": 531,
+        "prefix": 500,
+        "name": "YENİÇAĞA",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "YENİÇAĞA Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.112157,
+          40.745308
+        ]
+      },
+      "properties": {
+        "id": 532,
+        "prefix": 500,
+        "name": "DÖRTDİVAN",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "Van",
+        "query": "DÖRTDİVAN Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.196207,
+          40.742479
+        ]
+      },
+      "properties": {
+        "id": 533,
+        "prefix": 500,
+        "name": "GEREDE",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "GEREDE Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.415075,
+          40.439078
+        ]
+      },
+      "properties": {
+        "id": 534,
+        "prefix": 500,
+        "name": "PELİTÇİK (ÇAMLIDERE)",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.496936,
+          40.332333
+        ]
+      },
+      "properties": {
+        "id": 535,
+        "prefix": 500,
+        "name": "ÇELTİKÇİ (KIZILCAHAMAM)",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "ÇELTİKÇİ (KIZILCAHAMAM) Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.603645,
+          40.077745
+        ]
+      },
+      "properties": {
+        "id": 536,
+        "prefix": 500,
+        "name": "AKINCI",
+        "otoyol": "Anadolu Otoyolu",
+        "il": "",
+        "query": "AKINCI Anadolu Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.870842,
+          38.365689
+        ]
+      },
+      "properties": {
+        "id": 601,
+        "prefix": 600,
+        "name": "SEFERİHİSAR",
+        "otoyol": "İzmir - Çeşme Otoyolu",
+        "il": "",
+        "query": "SEFERİHİSAR İzmir - Çeşme Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.789535,
+          38.319234
+        ]
+      },
+      "properties": {
+        "id": 602,
+        "prefix": 600,
+        "name": "URLA",
+        "otoyol": "İzmir - Çeşme Otoyolu",
+        "il": "",
+        "query": "URLA İzmir - Çeşme Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.687551,
+          38.30018
+        ]
+      },
+      "properties": {
+        "id": 603,
+        "prefix": 600,
+        "name": "KARABURUN",
+        "otoyol": "İzmir - Çeşme Otoyolu",
+        "il": "",
+        "query": "KARABURUN İzmir - Çeşme Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.564405,
+          38.282561
+        ]
+      },
+      "properties": {
+        "id": 604,
+        "prefix": 600,
+        "name": "ZEYTİNLER",
+        "otoyol": "İzmir - Çeşme Otoyolu",
+        "il": "",
+        "query": "ZEYTİNLER İzmir - Çeşme Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.382422,
+          38.280118
+        ]
+      },
+      "properties": {
+        "id": 605,
+        "prefix": 600,
+        "name": "ALAÇATI",
+        "otoyol": "İzmir - Çeşme Otoyolu",
+        "il": "",
+        "query": "ALAÇATI İzmir - Çeşme Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.308243,
+          38.298797
+        ]
+      },
+      "properties": {
+        "id": 606,
+        "prefix": 600,
+        "name": "ÇEŞME",
+        "otoyol": "İzmir - Çeşme Otoyolu",
+        "il": "",
+        "query": "ÇEŞME İzmir - Çeşme Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.233219,
+          38.354886
+        ]
+      },
+      "properties": {
+        "id": 701,
+        "prefix": 700,
+        "name": "IŞIKKENT",
+        "otoyol": "İzmir - Aydın Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2188,
+          38.267907
+        ]
+      },
+      "properties": {
+        "id": 702,
+        "prefix": 700,
+        "name": "TAHTALIÇAY",
+        "otoyol": "İzmir - Aydın Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3123742,
+          38.177258
+        ]
+      },
+      "properties": {
+        "id": 703,
+        "prefix": 700,
+        "name": "TORBALI",
+        "otoyol": "İzmir - Aydın Otoyolu",
+        "il": "",
+        "query": "TORBALI İzmir - Aydın Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4331644,
+          38.0307899
+        ]
+      },
+      "properties": {
+        "id": 704,
+        "prefix": 700,
+        "name": "BELEVİ",
+        "otoyol": "İzmir - Aydın Otoyolu",
+        "il": "",
+        "query": "BELEVİ İzmir - Aydın Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5773573,
+          37.8845588
+        ]
+      },
+      "properties": {
+        "id": 705,
+        "prefix": 700,
+        "name": "GERMENCİK",
+        "otoyol": "İzmir - Aydın Otoyolu",
+        "il": "",
+        "query": "GERMENCİK İzmir - Aydın Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.81086,
+          37.844026
+        ]
+      },
+      "properties": {
+        "id": 706,
+        "prefix": 700,
+        "name": "AYDIN BATI",
+        "otoyol": "İzmir - Aydın Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.434256,
+          37.02829
+        ]
+      },
+      "properties": {
+        "id": 801,
+        "prefix": 800,
+        "name": "ADANA DOĞU ALIN",
+        "otoyol": "Çukurova Adana - Antep Otoyolu",
+        "il": "Adana",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.832853,
+          36.984736
+        ]
+      },
+      "properties": {
+        "id": 802,
+        "prefix": 800,
+        "name": "CEYHAN",
+        "otoyol": "Çukurova Adana - Antep Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.120944,
+          37.080056
+        ]
+      },
+      "properties": {
+        "id": 803,
+        "prefix": 800,
+        "name": "TOPRAKKALE",
+        "otoyol": "Çukurova Adana - Antep Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.194758,
+          37.086717
+        ]
+      },
+      "properties": {
+        "id": 804,
+        "prefix": 800,
+        "name": "SAKIZGEDİĞİ",
+        "otoyol": "Çukurova Adana - Antep Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.245656,
+          37.104824
+        ]
+      },
+      "properties": {
+        "id": 805,
+        "prefix": 800,
+        "name": "OSMANİYE",
+        "otoyol": "Çukurova Adana - Antep Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.118498,
+          36.420021
+        ]
+      },
+      "properties": {
+        "id": 806,
+        "prefix": 800,
+        "name": "OSMANİYE ORG.SAN.",
+        "otoyol": "Çukurova Adana - Antep Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.139526,
+          36.960255
+        ]
+      },
+      "properties": {
+        "id": 807,
+        "prefix": 800,
+        "name": "ERZİN",
+        "otoyol": "Çukurova Adana - Antep Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.019192,
+          36.971363
+        ]
+      },
+      "properties": {
+        "id": 808,
+        "prefix": 800,
+        "name": "YUMURTALIK SERBEST B.",
+        "otoyol": "Çukurova Adana - Antep Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.230292,
+          36.855867
+        ]
+      },
+      "properties": {
+        "id": 809,
+        "prefix": 800,
+        "name": "DÖRTYOL",
+        "otoyol": "Çukurova Adana - Antep Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.22201,
+          36.742461
+        ]
+      },
+      "properties": {
+        "id": 810,
+        "prefix": 800,
+        "name": "PAYAS",
+        "otoyol": "Çukurova Adana - Antep Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.215916,
+          36.70176
+        ]
+      },
+      "properties": {
+        "id": 811,
+        "prefix": 800,
+        "name": "İSKENDERUN OSB",
+        "otoyol": "Çukurova Adana - Antep Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.206689,
+          36.607024
+        ]
+      },
+      "properties": {
+        "id": 812,
+        "prefix": 800,
+        "name": "İSKENDERUN",
+        "otoyol": "Çukurova Adana - Antep Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.420021,
+          37.197588
+        ]
+      },
+      "properties": {
+        "id": 813,
+        "prefix": 800,
+        "name": "DÜZİÇİ",
+        "otoyol": "Çukurova Adana - Antep Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.513147,
+          37.18337
+        ]
+      },
+      "properties": {
+        "id": 814,
+        "prefix": 800,
+        "name": "BAHÇE",
+        "otoyol": "Çukurova Adana - Antep Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.758108,
+          37.194376
+        ]
+      },
+      "properties": {
+        "id": 815,
+        "prefix": 800,
+        "name": "KÖMÜRLER (NURDAĞI)",
+        "otoyol": "Çukurova Adana - Antep Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.126408,
+          37.289354
+        ]
+      },
+      "properties": {
+        "id": 816,
+        "prefix": 800,
+        "name": "NARLI",
+        "otoyol": "Çukurova Adana - Antep Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.269527,
+          37.206481
+        ]
+      },
+      "properties": {
+        "id": 817,
+        "prefix": 800,
+        "name": "GAZİANTEP BATI ALIN",
+        "otoyol": "Çukurova Adana - Antep Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.459244,
+          37.087356
+        ]
+      },
+      "properties": {
+        "id": 901,
+        "prefix": 900,
+        "name": "GAZİANTEP DOĞU",
+        "otoyol": "Çukurova Antep - Urfa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.819362,
+          37.026028
+        ]
+      },
+      "properties": {
+        "id": 902,
+        "prefix": 900,
+        "name": "NİZİP",
+        "otoyol": "Çukurova Antep - Urfa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.013039,
+          37.07689
+        ]
+      },
+      "properties": {
+        "id": 903,
+        "prefix": 900,
+        "name": "BİRECİK",
+        "otoyol": "Çukurova Antep - Urfa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.457856,
+          37.127478
+        ]
+      },
+      "properties": {
+        "id": 904,
+        "prefix": 900,
+        "name": "SURUÇ",
+        "otoyol": "Çukurova Antep - Urfa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.612309,
+          37.222539
+        ]
+      },
+      "properties": {
+        "id": 905,
+        "prefix": 900,
+        "name": "ŞANLIURFA",
+        "otoyol": "Çukurova Antep - Urfa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.744928,
+          38.03763
+        ]
+      },
+      "properties": {
+        "id": 1001,
+        "prefix": 1000,
+        "name": "NİĞDE KUZEY",
+        "otoyol": "Çukurova Niğde - Adana Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.714093,
+          37.969106
+        ]
+      },
+      "properties": {
+        "id": 1002,
+        "prefix": 1000,
+        "name": "GÖLCÜK ALIN",
+        "otoyol": "Çukurova Niğde - Adana Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.621696,
+          37.771875
+        ]
+      },
+      "properties": {
+        "id": 1003,
+        "prefix": 1000,
+        "name": "KEMERHİSAR",
+        "otoyol": "Çukurova Niğde - Adana Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.658861,
+          37.65006
+        ]
+      },
+      "properties": {
+        "id": 1004,
+        "prefix": 1000,
+        "name": "EMİNLİK ALIN",
+        "otoyol": "Çukurova Niğde - Adana Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.878588,
+          37.452071
+        ]
+      },
+      "properties": {
+        "id": 1005,
+        "prefix": 1000,
+        "name": "POZANTI (KUZEY)",
+        "otoyol": "Çukurova Niğde - Adana Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.792199,
+          37.326847
+        ]
+      },
+      "properties": {
+        "id": 1006,
+        "prefix": 1000,
+        "name": "TEKİR",
+        "otoyol": "Çukurova Niğde - Adana Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.816897,
+          37.200323
+        ]
+      },
+      "properties": {
+        "id": 1007,
+        "prefix": 1000,
+        "name": "ÇAMALAN",
+        "otoyol": "Çukurova Niğde - Adana Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.973978,
+          36.978845
+        ]
+      },
+      "properties": {
+        "id": 1008,
+        "prefix": 1000,
+        "name": "YENİCE",
+        "otoyol": "Çukurova Niğde - Adana Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.16567,
+          37.039473
+        ]
+      },
+      "properties": {
+        "id": 1009,
+        "prefix": 1000,
+        "name": "ADANA BATI ALIN",
+        "otoyol": "Çukurova Niğde - Adana Otoyolu",
+        "il": "Adana",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.945021,
+          37.001081
+        ]
+      },
+      "properties": {
+        "id": 1010,
+        "prefix": 1000,
+        "name": "ÇAMTEPE",
+        "otoyol": "Çukurova Niğde - Adana Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.860555,
+          36.943108
+        ]
+      },
+      "properties": {
+        "id": 1011,
+        "prefix": 1000,
+        "name": "TARSUS",
+        "otoyol": "Çukurova Niğde - Adana Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.776964,
+          36.946842
+        ]
+      },
+      "properties": {
+        "id": 1012,
+        "prefix": 1000,
+        "name": "TARSUS OSB",
+        "otoyol": "Çukurova Niğde - Adana Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.633455,
+          36.884806
+        ]
+      },
+      "properties": {
+        "id": 1013,
+        "prefix": 1000,
+        "name": "MERSİN ALIN",
+        "otoyol": "Çukurova Niğde - Adana Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8360821,
+          41.0636351
+        ]
+      },
+      "properties": {
+        "id": 1101,
+        "prefix": 1100,
+        "name": "MAHMUTBEY",
+        "otoyol": "Avrupa Otoyolu",
+        "il": "",
+        "query": "MAHMUTBEY Avrupa Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7169362,
+          41.0548997
+        ]
+      },
+      "properties": {
+        "id": 1102,
+        "prefix": 1100,
+        "name": "ISPARTAKULE",
+        "otoyol": "Avrupa Otoyolu",
+        "il": "Isparta",
+        "query": "ISPARTAKULE Avrupa Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.684831,
+          41.051851
+        ]
+      },
+      "properties": {
+        "id": 1103,
+        "prefix": 1100,
+        "name": "AVCILAR",
+        "otoyol": "Avrupa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.670518,
+          41.054041
+        ]
+      },
+      "properties": {
+        "id": 1104,
+        "prefix": 1100,
+        "name": "ESENYURT",
+        "otoyol": "Avrupa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.633375,
+          41.086794
+        ]
+      },
+      "properties": {
+        "id": 1105,
+        "prefix": 1100,
+        "name": "HADIMKÖY",
+        "otoyol": "Avrupa Otoyolu",
+        "il": "",
+        "query": "HADIMKÖY Avrupa Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.510517,
+          41.087719
+        ]
+      },
+      "properties": {
+        "id": 1106,
+        "prefix": 1100,
+        "name": "ÇATALCA",
+        "otoyol": "Avrupa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.466864,
+          41.055803
+        ]
+      },
+      "properties": {
+        "id": 1107,
+        "prefix": 1100,
+        "name": "K.BURGAZ",
+        "otoyol": "Avrupa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.383093,
+          41.068775
+        ]
+      },
+      "properties": {
+        "id": 1108,
+        "prefix": 1100,
+        "name": "SELİMPAŞA",
+        "otoyol": "Avrupa Otoyolu",
+        "il": "",
+        "query": "SELİMPAŞA Avrupa Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.262393,
+          41.110044
+        ]
+      },
+      "properties": {
+        "id": 1109,
+        "prefix": 1100,
+        "name": "SİLİVRİ",
+        "otoyol": "Avrupa Otoyolu",
+        "il": "",
+        "query": "SİLİVRİ Avrupa Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.183923,
+          41.119134
+        ]
+      },
+      "properties": {
+        "id": 1110,
+        "prefix": 1100,
+        "name": "KINALI",
+        "otoyol": "Avrupa Otoyolu",
+        "il": "",
+        "query": "KINALI Avrupa Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.207312,
+          41.126502
+        ]
+      },
+      "properties": {
+        "id": 1111,
+        "prefix": 1100,
+        "name": "KÜÇÜKILIÇLI",
+        "otoyol": "Avrupa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.084381,
+          41.196709
+        ]
+      },
+      "properties": {
+        "id": 1112,
+        "prefix": 1100,
+        "name": "ÇERKEZKÖY",
+        "otoyol": "Avrupa Otoyolu",
+        "il": "",
+        "query": "ÇERKEZKÖY Avrupa Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.874804,
+          41.226707
+        ]
+      },
+      "properties": {
+        "id": 1113,
+        "prefix": 1100,
+        "name": "ÇORLU",
+        "otoyol": "Avrupa Otoyolu",
+        "il": "",
+        "query": "ÇORLU Avrupa Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.685204,
+          41.33081
+        ]
+      },
+      "properties": {
+        "id": 1114,
+        "prefix": 1100,
+        "name": "SARAY",
+        "otoyol": "Avrupa Otoyolu",
+        "il": "",
+        "query": "SARAY Avrupa Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.389388,
+          41.447169
+        ]
+      },
+      "properties": {
+        "id": 1115,
+        "prefix": 1100,
+        "name": "LÜLEBURGAZ",
+        "otoyol": "Avrupa Otoyolu",
+        "il": "",
+        "query": "LÜLEBURGAZ Avrupa Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.118506,
+          41.503213
+        ]
+      },
+      "properties": {
+        "id": 1116,
+        "prefix": 1100,
+        "name": "BABAESKİ",
+        "otoyol": "Avrupa Otoyolu",
+        "il": "",
+        "query": "BABAESKİ Avrupa Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.846316,
+          41.616839
+        ]
+      },
+      "properties": {
+        "id": 1117,
+        "prefix": 1100,
+        "name": "HAVSA",
+        "otoyol": "Avrupa Otoyolu",
+        "il": "",
+        "query": "HAVSA Avrupa Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.630226,
+          41.660754
+        ]
+      },
+      "properties": {
+        "id": 1118,
+        "prefix": 1100,
+        "name": "EDİRNE",
+        "otoyol": "Avrupa Otoyolu",
+        "il": "",
+        "query": "EDİRNE Avrupa Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.517002,
+          40.762866
+        ]
+      },
+      "properties": {
+        "id": 1201,
+        "prefix": 1200,
+        "name": "Osmangazi Köprüsü",
+        "otoyol": "Gebze - Orhangazi - Bursa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.481125,
+          40.696814
+        ]
+      },
+      "properties": {
+        "id": 1202,
+        "prefix": 1200,
+        "name": "Altınova",
+        "otoyol": "Gebze - Orhangazi - Bursa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.385681,
+          40.63832
+        ]
+      },
+      "properties": {
+        "id": 1203,
+        "prefix": 1200,
+        "name": "Kılıç",
+        "otoyol": "Gebze - Orhangazi - Bursa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.340148,
+          40.502879
+        ]
+      },
+      "properties": {
+        "id": 1204,
+        "prefix": 1200,
+        "name": "Orhangazi",
+        "otoyol": "Gebze - Orhangazi - Bursa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.234877,
+          40.430359
+        ]
+      },
+      "properties": {
+        "id": 1205,
+        "prefix": 1200,
+        "name": "Gemlik",
+        "otoyol": "Gebze - Orhangazi - Bursa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.148359,
+          40.414284
+        ]
+      },
+      "properties": {
+        "id": 1206,
+        "prefix": 1200,
+        "name": "Bursa Serbest Bölge",
+        "otoyol": "Gebze - Orhangazi - Bursa Otoyolu",
+        "il": "Bursa",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.035535,
+          40.285749
+        ]
+      },
+      "properties": {
+        "id": 1207,
+        "prefix": 1200,
+        "name": "Bursa Kuzey",
+        "otoyol": "Gebze - Orhangazi - Bursa Otoyolu",
+        "il": "Bursa",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.805594,
+          41.138527
+        ]
+      },
+      "properties": {
+        "id": 1301,
+        "prefix": 1300,
+        "name": "Fenertepe",
+        "otoyol": "Yavuz Sultan Selim Köprüsü / Kuzey Marmara Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8307,
+          41.210496
+        ]
+      },
+      "properties": {
+        "id": 1302,
+        "prefix": 1300,
+        "name": "Işıklar",
+        "otoyol": "Yavuz Sultan Selim Köprüsü / Kuzey Marmara Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.841772,
+          41.225219
+        ]
+      },
+      "properties": {
+        "id": 1304,
+        "prefix": 1300,
+        "name": "Odayeri",
+        "otoyol": "Yavuz Sultan Selim Köprüsü / Kuzey Marmara Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.02266,
+          41.228751
+        ]
+      },
+      "properties": {
+        "id": 1305,
+        "prefix": 1300,
+        "name": "Uskumruköy",
+        "otoyol": "Yavuz Sultan Selim Köprüsü / Kuzey Marmara Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.200845,
+          41.19248
+        ]
+      },
+      "properties": {
+        "id": 1306,
+        "prefix": 1300,
+        "name": "Riva",
+        "otoyol": "Yavuz Sultan Selim Köprüsü / Kuzey Marmara Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.293499,
+          41.114736
+        ]
+      },
+      "properties": {
+        "id": 1307,
+        "prefix": 1300,
+        "name": "Hüseyinli",
+        "otoyol": "Yavuz Sultan Selim Köprüsü / Kuzey Marmara Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.273329,
+          41.050426
+        ]
+      },
+      "properties": {
+        "id": 1308,
+        "prefix": 1300,
+        "name": "Reşadiye",
+        "otoyol": "Yavuz Sultan Selim Köprüsü / Kuzey Marmara Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.268737,
+          41.030147
+        ]
+      },
+      "properties": {
+        "id": 1309,
+        "prefix": 1300,
+        "name": "Alemdağ",
+        "otoyol": "Yavuz Sultan Selim Köprüsü / Kuzey Marmara Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.272814,
+          41.007531
+        ]
+      },
+      "properties": {
+        "id": 1310,
+        "prefix": 1300,
+        "name": "Paşaköy",
+        "otoyol": "Yavuz Sultan Selim Köprüsü / Kuzey Marmara Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.320149,
+          40.961464
+        ]
+      },
+      "properties": {
+        "id": 1311,
+        "prefix": 1300,
+        "name": "Mecidiye",
+        "otoyol": "Yavuz Sultan Selim Köprüsü / Kuzey Marmara Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.353505,
+          40.941276
+        ]
+      },
+      "properties": {
+        "id": 1312,
+        "prefix": 1300,
+        "name": "Kurnaköy",
+        "otoyol": "Yavuz Sultan Selim Köprüsü / Kuzey Marmara Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.196068,
+          41.12466
+        ]
+      },
+      "properties": {
+        "id": 1401,
+        "prefix": 1400,
+        "name": "KINALI (G11)",
+        "otoyol": "Kuzey Marmara Otoyolu Avrupa Kesimi",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.295588,
+          41.140822
+        ]
+      },
+      "properties": {
+        "id": 1402,
+        "prefix": 1400,
+        "name": "SİLİVRİ (G12)",
+        "otoyol": "Kuzey Marmara Otoyolu Avrupa Kesimi",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.472056,
+          41.165833
+        ]
+      },
+      "properties": {
+        "id": 1403,
+        "prefix": 1400,
+        "name": "ÇATALCA (G13)",
+        "otoyol": "Kuzey Marmara Otoyolu Avrupa Kesimi",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.561419,
+          41.163986
+        ]
+      },
+      "properties": {
+        "id": 1404,
+        "prefix": 1400,
+        "name": "NAKKAŞ (G14)",
+        "otoyol": "Kuzey Marmara Otoyolu Avrupa Kesimi",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.598313,
+          41.221504
+        ]
+      },
+      "properties": {
+        "id": 1405,
+        "prefix": 1400,
+        "name": "YASSIÖREN (G21)",
+        "otoyol": "Kuzey Marmara Otoyolu Avrupa Kesimi",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.677063,
+          41.250388
+        ]
+      },
+      "properties": {
+        "id": 1406,
+        "prefix": 1400,
+        "name": "TAYAKADIN (G22)",
+        "otoyol": "Kuzey Marmara Otoyolu Avrupa Kesimi",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.702898,
+          41.244194
+        ]
+      },
+      "properties": {
+        "id": 1407,
+        "prefix": 1400,
+        "name": "FATİH (G23)",
+        "otoyol": "Kuzey Marmara Otoyolu Avrupa Kesimi",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.353505,
+          40.941296
+        ]
+      },
+      "properties": {
+        "id": 1501,
+        "prefix": 1500,
+        "name": "KURNAKÖY 2",
+        "otoyol": "Kuzey Marmara Otoyolu Anadolu Kesimi",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.414563,
+          40.934139
+        ]
+      },
+      "properties": {
+        "id": 1502,
+        "prefix": 1500,
+        "name": "İSTANBULPARK",
+        "otoyol": "Kuzey Marmara Otoyolu Anadolu Kesimi",
+        "il": "İstanbul",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.461083,
+          40.90343
+        ]
+      },
+      "properties": {
+        "id": 1503,
+        "prefix": 1500,
+        "name": "BALÇIK",
+        "otoyol": "Kuzey Marmara Otoyolu Anadolu Kesimi",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.557128,
+          40.888926
+        ]
+      },
+      "properties": {
+        "id": 1504,
+        "prefix": 1500,
+        "name": "MERMECİLER",
+        "otoyol": "Kuzey Marmara Otoyolu Anadolu Kesimi",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.754603,
+          40.879793
+        ]
+      },
+      "properties": {
+        "id": 1505,
+        "prefix": 1500,
+        "name": "SEVİNDİKLİ",
+        "otoyol": "Kuzey Marmara Otoyolu Anadolu Kesimi",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.015979,
+          40.794776
+        ]
+      },
+      "properties": {
+        "id": 1506,
+        "prefix": 1500,
+        "name": "İLİMTEPE",
+        "otoyol": "Kuzey Marmara Otoyolu Anadolu Kesimi",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.032845,
+          40.766375
+        ]
+      },
+      "properties": {
+        "id": 1508,
+        "prefix": 1500,
+        "name": "İZMİT DOĞU",
+        "otoyol": "Kuzey Marmara Otoyolu Anadolu Kesimi",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.22253,
+          40.849663
+        ]
+      },
+      "properties": {
+        "id": 1509,
+        "prefix": 1500,
+        "name": "AKMEŞE",
+        "otoyol": "Kuzey Marmara Otoyolu Anadolu Kesimi",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.355245,
+          40.844813
+        ]
+      },
+      "properties": {
+        "id": 1510,
+        "prefix": 1500,
+        "name": "ADAPAZARI-1",
+        "otoyol": "Kuzey Marmara Otoyolu Anadolu Kesimi",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.35267,
+          40.836764
+        ]
+      },
+      "properties": {
+        "id": 1511,
+        "prefix": 1500,
+        "name": "ADAPAZARI-2",
+        "otoyol": "Kuzey Marmara Otoyolu Anadolu Kesimi",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.441785,
+          40.817483
+        ]
+      },
+      "properties": {
+        "id": 1512,
+        "prefix": 1500,
+        "name": "KARASU",
+        "otoyol": "Kuzey Marmara Otoyolu Anadolu Kesimi",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.099109,
+          38.614054
+        ]
+      },
+      "properties": {
+        "id": 1601,
+        "prefix": 1600,
+        "name": "MENEMEN",
+        "otoyol": "Menemen - Aliağa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.036291,
+          38.695746
+        ]
+      },
+      "properties": {
+        "id": 1602,
+        "prefix": 1600,
+        "name": "ESKİFOÇA",
+        "otoyol": "Menemen - Aliağa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.997185,
+          38.723306
+        ]
+      },
+      "properties": {
+        "id": 1603,
+        "prefix": 1600,
+        "name": "YENİFOÇA",
+        "otoyol": "Menemen - Aliağa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.984396,
+          38.771692
+        ]
+      },
+      "properties": {
+        "id": 1604,
+        "prefix": 1600,
+        "name": "ALİAĞA PETKİM",
+        "otoyol": "Menemen - Aliağa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.017612,
+          38.797519
+        ]
+      },
+      "properties": {
+        "id": 1605,
+        "prefix": 1600,
+        "name": "ALİAĞA OSB",
+        "otoyol": "Menemen - Aliağa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.088723,
+          38.896182
+        ]
+      },
+      "properties": {
+        "id": 1606,
+        "prefix": 1600,
+        "name": "YENİŞAKRAN",
+        "otoyol": "Menemen - Aliağa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.060614,
+          38.960549
+        ]
+      },
+      "properties": {
+        "id": 1607,
+        "prefix": 1600,
+        "name": "ÇANDARLI",
+        "otoyol": "Menemen - Aliağa Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.553751,
+          40.760622
+        ]
+      },
+      "properties": {
+        "id": 1513,
+        "prefix": 1500,
+        "name": "KMO AKYAZI",
+        "otoyol": "Kuzey Marmara Otoyolu Anadolu Kesimi",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.636578,
+          40.738291
+        ]
+      },
+      "properties": {
+        "id": 1514,
+        "prefix": 1500,
+        "name": "TEM AKYAZI",
+        "otoyol": "Kuzey Marmara Otoyolu Anadolu Kesimi",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.74488,
+          39.65233
+        ]
+      },
+      "properties": {
+        "id": 1701,
+        "prefix": 1700,
+        "name": "Ankara Alın",
+        "otoyol": "Ankara - Niğde Otoyolu",
+        "il": "Ankara",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.789884,
+          39.6106196
+        ]
+      },
+      "properties": {
+        "id": 1702,
+        "prefix": 1700,
+        "name": "Karagedik",
+        "otoyol": "Ankara - Niğde Otoyolu",
+        "il": "",
+        "query": "Karagedik Ankara - Niğde Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.877874,
+          39.547439
+        ]
+      },
+      "properties": {
+        "id": 1703,
+        "prefix": 1700,
+        "name": "Ahiboz",
+        "otoyol": "Ankara - Niğde Otoyolu",
+        "il": "",
+        "query": "Ahiboz Ankara - Niğde Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.977352,
+          39.388749
+        ]
+      },
+      "properties": {
+        "id": 1704,
+        "prefix": 1700,
+        "name": "Emirler",
+        "otoyol": "Ankara - Niğde Otoyolu",
+        "il": "",
+        "query": "Emirler Ankara - Niğde Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.132963,
+          39.239309
+        ]
+      },
+      "properties": {
+        "id": 1705,
+        "prefix": 1700,
+        "name": "Kulu-Kırıkkale",
+        "otoyol": "Ankara - Niğde Otoyolu",
+        "il": "Kırıkkale",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.426375,
+          39.120908
+        ]
+      },
+      "properties": {
+        "id": 1706,
+        "prefix": 1700,
+        "name": "Acıkuyu",
+        "otoyol": "Ankara - Niğde Otoyolu",
+        "il": "",
+        "query": "Acıkuyu Ankara - Niğde Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.8133,
+          39.009282
+        ]
+      },
+      "properties": {
+        "id": 1707,
+        "prefix": 1700,
+        "name": "Evren-Sarıyahşi",
+        "otoyol": "Ankara - Niğde Otoyolu",
+        "il": "",
+        "query": "Evren-Sarıyahşi Ankara - Niğde Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.96271,
+          38.945259
+        ]
+      },
+      "properties": {
+        "id": 1708,
+        "prefix": 1700,
+        "name": "Ağaçören",
+        "otoyol": "Ankara - Niğde Otoyolu",
+        "il": "",
+        "query": "Ağaçören Ankara - Niğde Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.201727,
+          39.105657
+        ]
+      },
+      "properties": {
+        "id": 1709,
+        "prefix": 1700,
+        "name": "Kırşehir",
+        "otoyol": "Ankara - Niğde Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.123793,
+          38.774566
+        ]
+      },
+      "properties": {
+        "id": 1710,
+        "prefix": 1700,
+        "name": "Ortaköy",
+        "otoyol": "Ankara - Niğde Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.339314,
+          38.509594
+        ]
+      },
+      "properties": {
+        "id": 1711,
+        "prefix": 1700,
+        "name": "Alayhan",
+        "otoyol": "Ankara - Niğde Otoyolu",
+        "il": "",
+        "query": "Alayhan Ankara - Niğde Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.564447,
+          38.342404
+        ]
+      },
+      "properties": {
+        "id": 1712,
+        "prefix": 1700,
+        "name": "Derinkuyu",
+        "otoyol": "Ankara - Niğde Otoyolu",
+        "il": "",
+        "query": "Derinkuyu Ankara - Niğde Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.050614,
+          40.856218
+        ]
+      },
+      "properties": {
+        "id": 1801,
+        "prefix": 1800,
+        "name": "MALKARA G-1",
+        "otoyol": "Malkara - Çanakkale Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.869293,
+          40.584728
+        ]
+      },
+      "properties": {
+        "id": 1802,
+        "prefix": 1800,
+        "name": "KAVAKKÖY G-2",
+        "otoyol": "Malkara - Çanakkale Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.691389,
+          40.487825
+        ]
+      },
+      "properties": {
+        "id": 1803,
+        "prefix": 1800,
+        "name": "GELİBOLU KUZEY G-3",
+        "otoyol": "Malkara - Çanakkale Otoyolu",
+        "il": "Bolu",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.609528,
+          40.371939
+        ]
+      },
+      "properties": {
+        "id": 1804,
+        "prefix": 1800,
+        "name": "GELİBOLU GÜNEY G-4",
+        "otoyol": "Malkara - Çanakkale Otoyolu",
+        "il": "Bolu",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.636683,
+          40.339882
+        ]
+      },
+      "properties": {
+        "id": 1805,
+        "prefix": 1800,
+        "name": "1915 ÇANAKKALE KÖPRÜSÜ G-5",
+        "otoyol": "Malkara - Çanakkale Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.626242,
+          38.260055
+        ]
+      },
+      "properties": {
+        "id": 1713,
+        "prefix": 1700,
+        "name": "Çiftlik",
+        "otoyol": "Ankara - Niğde Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.724736,
+          37.975873
+        ]
+      },
+      "properties": {
+        "id": 1714,
+        "prefix": 1700,
+        "name": "Niğde Alın",
+        "otoyol": "Ankara - Niğde Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.863424,
+          37.813824
+        ]
+      },
+      "properties": {
+        "id": 1901,
+        "prefix": 1900,
+        "name": "AYDIN ALIN",
+        "otoyol": "Aydın - Denizli Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.055992,
+          37.791476
+        ]
+      },
+      "properties": {
+        "id": 1902,
+        "prefix": 1900,
+        "name": "KÖŞK",
+        "otoyol": "Aydın - Denizli Otoyolu",
+        "il": "",
+        "query": "KÖŞK Aydın - Denizli Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.210101,
+          37.824873
+        ]
+      },
+      "properties": {
+        "id": 1903,
+        "prefix": 1900,
+        "name": "YENİ PAZAR",
+        "otoyol": "Aydın - Denizli Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.324642,
+          37.832669
+        ]
+      },
+      "properties": {
+        "id": 1904,
+        "prefix": 1900,
+        "name": "NAZİLLİ",
+        "otoyol": "Aydın - Denizli Otoyolu",
+        "il": "",
+        "query": "NAZİLLİ Aydın - Denizli Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.50405,
+          37.879055
+        ]
+      },
+      "properties": {
+        "id": 1905,
+        "prefix": 1900,
+        "name": "KUYUCAK",
+        "otoyol": "Aydın - Denizli Otoyolu",
+        "il": "",
+        "query": "KUYUCAK Aydın - Denizli Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.720493,
+          37.949411
+        ]
+      },
+      "properties": {
+        "id": 1906,
+        "prefix": 1900,
+        "name": "BUHARKENT",
+        "otoyol": "Aydın - Denizli Otoyolu",
+        "il": "",
+        "query": "BUHARKENT Aydın - Denizli Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.943138,
+          37.897143
+        ]
+      },
+      "properties": {
+        "id": 1907,
+        "prefix": 1900,
+        "name": "SARAYKÖY",
+        "otoyol": "Aydın - Denizli Otoyolu",
+        "il": "",
+        "query": "SARAYKÖY Aydın - Denizli Otoyolu Türkiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.011631,
+          37.868385
+        ]
+      },
+      "properties": {
+        "id": 1908,
+        "prefix": 1900,
+        "name": "KUMKISIK-A",
+        "otoyol": "Aydın - Denizli Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.002919,
+          37.863711
+        ]
+      },
+      "properties": {
+        "id": 1909,
+        "prefix": 1900,
+        "name": "KUMKISIK-B",
+        "otoyol": "Aydın - Denizli Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.147587,
+          37.856052
+        ]
+      },
+      "properties": {
+        "id": 1910,
+        "prefix": 1900,
+        "name": "PAMUKKALE",
+        "otoyol": "Aydın - Denizli Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.305338,
+          37.831584
+        ]
+      },
+      "properties": {
+        "id": 1911,
+        "prefix": 1900,
+        "name": "KOCABAŞ",
+        "otoyol": "Aydın - Denizli Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.777356,
+          40.243472
+        ]
+      },
+      "properties": {
+        "id": 2101,
+        "prefix": 2100,
+        "name": "Bursa Batı",
+        "otoyol": "Orhangazi - İzmir Otoyolu",
+        "il": "Bursa",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.656206,
+          40.267282
+        ]
+      },
+      "properties": {
+        "id": 2102,
+        "prefix": 2100,
+        "name": "Teknosab",
+        "otoyol": "Orhangazi - İzmir Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.352022,
+          40.197071
+        ]
+      },
+      "properties": {
+        "id": 2103,
+        "prefix": 2100,
+        "name": "Karacabey - Mustafakemalpaşa - 1",
+        "otoyol": "Orhangazi - İzmir Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.351722,
+          40.189007
+        ]
+      },
+      "properties": {
+        "id": 2104,
+        "prefix": 2100,
+        "name": "Karacabey - Mustafakemalpaşa - 2",
+        "otoyol": "Orhangazi - İzmir Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.163881,
+          39.966602
+        ]
+      },
+      "properties": {
+        "id": 2105,
+        "prefix": 2100,
+        "name": "Susurluk",
+        "otoyol": "Orhangazi - İzmir Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.990675,
+          39.758907
+        ]
+      },
+      "properties": {
+        "id": 2106,
+        "prefix": 2100,
+        "name": "Balıkesir Kuzey",
+        "otoyol": "Orhangazi - İzmir Otoyolu",
+        "il": "Balıkesir",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.716274,
+          39.636504
+        ]
+      },
+      "properties": {
+        "id": 2107,
+        "prefix": 2100,
+        "name": "Balıkesir Batı",
+        "otoyol": "Orhangazi - İzmir Otoyolu",
+        "il": "Balıkesir",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.631345,
+          39.381319
+        ]
+      },
+      "properties": {
+        "id": 2108,
+        "prefix": 2100,
+        "name": "Savaştepe",
+        "otoyol": "Orhangazi - İzmir Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.578688,
+          39.255991
+        ]
+      },
+      "properties": {
+        "id": 2109,
+        "prefix": 2100,
+        "name": "Soma",
+        "otoyol": "Orhangazi - İzmir Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.705288,
+          39.09577
+        ]
+      },
+      "properties": {
+        "id": 2110,
+        "prefix": 2100,
+        "name": "Kırkağaç",
+        "otoyol": "Orhangazi - İzmir Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.731981,
+          38.96629
+        ]
+      },
+      "properties": {
+        "id": 2111,
+        "prefix": 2100,
+        "name": "Akhisar",
+        "otoyol": "Orhangazi - İzmir Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.657463,
+          38.764624
+        ]
+      },
+      "properties": {
+        "id": 2112,
+        "prefix": 2100,
+        "name": "Saruhanlı",
+        "otoyol": "Orhangazi - İzmir Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.592936,
+          38.503522
+        ]
+      },
+      "properties": {
+        "id": 2113,
+        "prefix": 2100,
+        "name": "Turgutlu",
+        "otoyol": "Orhangazi - İzmir Otoyolu",
+        "il": "",
+        "query": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.246138,
+          38.443175
+        ]
+      },
+      "properties": {
+        "id": 2114,
+        "prefix": 2100,
+        "name": "İzmir",
+        "otoyol": "Orhangazi - İzmir Otoyolu",
+        "il": "İzmir",
+        "query": ""
+      }
+    }
+  ]
+}

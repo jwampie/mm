@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Melih Mavi, harita mühendisi ve tasarımcı</title>
+<meta name="description" content="Melih Mavi'nin portfolyosu: harita mühendisliği, CBS ve tasarım projeleri, içinde gezilebilen 3D bir adada.">
+<meta name="theme-color" content="#d3ecef">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2300704a'/%3E%3Cpath d='M4 17 10 9l6 4 6-4 6 8-6-2-6 3-6-3z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/overpass-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/stil.css">
+</head>
+<body class="yukleniyor">
+<canvas id="sahne" aria-label="Gezilebilir 3D ada" tabindex="0"></canvas>
+
+<div id="cerceve" aria-hidden="true"><canvas id="cetvel-ust"></canvas><canvas id="cetvel-sol"></canvas><i></i><i></i></div>
+
+<header id="ust">
+  <div class="kimlik"><h1>Melih Mavi</h1><p>Harita mühendisi, tasarımcı</p></div>
+  <nav aria-label="Ana menü">
+    <button id="d-harita" class="dugme dolu" title="Harita (M)"><svg viewBox="0 0 24 24"><path d="M9 4 3 6.5v13L9 17l6 2.5 6-2.5V4l-6 2.5zM9 4v13M15 6.5v13"/></svg><span>Projeler</span></button>
+    <button id="d-sunum" class="dugme" title="Yardım (P)" aria-label="Yardım"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.5v.01"/></svg><span>Yardım</span></button>
+  </nav>
+</header>
+
+<div id="araclar" role="group" aria-label="Araçlar">
+  <button id="d-arac" class="arac" title="Pickup’ı yanına çağır (R)"><svg viewBox="0 0 24 24"><path d="M2.5 16.5v-4H11v-5h4.5l3 5 3 1v3h-2M2.5 16.5h2M9.5 16.5h5"/><circle cx="7" cy="16.8" r="2.3"/><circle cx="17" cy="16.8" r="2.3"/></svg><span>Pickup</span></button>
+  <button id="d-katman" class="arac" title="Arazi katmanı (L)"><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zM3 12.5l9 5 9-5M3 17l9 5 9-5"/></svg><span>Arazi</span></button>
+  <button id="d-gece" class="arac" aria-pressed="false" title="Gece (N)"><svg viewBox="0 0 24 24"><path d="M19.5 14.5A8 8 0 0 1 9.5 4.5a8 8 0 1 0 10 10z"/></svg><span>Gece</span></button>
+  <button id="d-ses" class="arac" aria-pressed="false" title="Ses (K)"><svg viewBox="0 0 24 24"><path d="M4 9.5v5h4l5 4v-13l-5 4zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg><span>Ses</span></button>
+</div>
+
+<button id="minik" title="Haritayı aç" aria-label="Haritayı aç"><canvas width="300" height="300"></canvas><b id="sayac"></b></button>
+<div id="tuslar" aria-hidden="true"><span class="yaya"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> yürü</span><span class="yaya"><kbd>Boşluk</kbd> zıpla, havada süzül</span><span class="surucu"><kbd>W</kbd><kbd>S</kbd> gaz, fren</span><span class="surucu"><kbd>A</kbd><kbd>D</kbd> direksiyon</span><span class="surucu"><kbd>Boşluk</kbd> el freni</span><span class="surucu"><kbd>E</kbd> in</span><span class="surucu"><kbd>R</kbd> yola koy</span><span class="yaya"><kbd>Fare</kbd> etrafa bak</span><span class="pilot"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> uç</span><span class="pilot"><kbd>Q</kbd><kbd>E</kbd> dön</span><span class="pilot"><kbd>Boşluk</kbd> yüksel</span><span class="pilot"><kbd>Shift</kbd> alçal</span><span class="pilot"><kbd>F</kbd> fotoğraf</span></div>
+<button id="istem" hidden><kbd>E</kbd><span></span></button>
+<div id="gorev" role="group" aria-label="Uçuş görevi" hidden>
+  <svg class="ok" viewBox="0 0 24 24"><path d="M12 20V4M5 11l7-7 7 7"/></svg><div><b></b><p></p></div><span class="noktalar" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <button id="g-iptal" aria-label="Görevden çık"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+</div>
+<div id="flas" aria-hidden="true"></div>
+<div id="bildirim" role="status" aria-live="polite"></div>
+
+<div id="dokunma" aria-hidden="true"><div id="kol"><i></i></div><button id="alcal" tabindex="-1">Alçal</button><button id="zipla" tabindex="-1">Zıpla</button></div>
+
+<aside id="panel" role="dialog" aria-modal="false" aria-labelledby="p-ad" hidden>
+  <div class="levha"><div><h2 id="p-ad"></h2><p id="p-tarih"></p></div><button id="p-kapat" aria-label="Kapat"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div>
+  <div id="p-govde" tabindex="-1"></div>
+</aside>
+
+<div id="menu" tabindex="-1" role="dialog" aria-modal="true" aria-label="Proje haritası" hidden>
+  <div class="pafta"><canvas></canvas><div id="pinler"></div><i id="ben"></i></div>
+  <div class="liste"><div class="liste-ust"><h2>Nereye süzülelim?</h2><button id="m-kapat" aria-label="Haritayı kapat"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div><div id="gruplar"></div></div>
+</div>
+
+<div id="sunum" role="group" aria-label="Ada tanıtımı" hidden>
+  <div class="adimlar" aria-hidden="true"></div>
+  <button id="s-geri" aria-label="Önceki adım"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+  <div class="metin" aria-live="polite"><b></b><p></p></div>
+  <button id="s-ileri" aria-label="Sonraki adım"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+  <button id="s-bitir" aria-label="Yardımı bitir, karaktere dön"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+</div>
+
+<div id="acilis"><p>Ada çiziliyor</p></div>
+<noscript><p style="position:fixed;inset:0;display:grid;place-content:center;background:#d3ecef;z-index:99;text-align:center">Bu portfolyo JavaScript ile çalışır. <a href="mailto:melihmavi1@gmail.com">melihmavi1@gmail.com</a></p></noscript>
+<script type="module" src="js/ana.js"></script>
+</body>
+</html>
